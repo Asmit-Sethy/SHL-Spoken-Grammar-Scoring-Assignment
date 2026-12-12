@@ -1,11 +1,37 @@
-﻿__pycache__/
-*.pyc
+﻿# Data and assignment materials
+dataset/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.pdf
+transcripts*.json
+validation_preds.csv
+preds_*.csv
+
+# Model weights and dependencies
 *.pt
 *.pth
-preds.csv
-transcripts.json
-dataset/
+*.ckpt
+*.safetensors
+*.bin
 .venv/
+venv/
 .deps/
-transcripts*.json
-preds*.csv
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+.aws/
+.codex/
+.agents/
